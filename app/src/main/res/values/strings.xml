@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">Domače naloge</string>
+    <string name="new_homework">Nova naloga</string>
+    <string name="details">Podrobnosti</string>
+
+    <string name="count">Odprte naloge: %1$d od %2$d</string>
+    <string name="motivation">Motivacija</string>
+    <string name="add_homework">Dodaj nalogo</string>
+    <string name="clear_done">Počisti opravljene</string>
+    <string name="clear_done_question">Ali res želiš odstraniti vse opravljene naloge?</string>
+    <string name="cleared">Opravljene naloge so odstranjene</string>
+    <string name="about">O aplikaciji</string>
+    <string name="about_text">Domače naloge, 1. naloga pri predmetu MOA.</string>
+    <string name="yes">Da</string>
+    <string name="no">Ne</string>
+    <string name="ok">V redu</string>
+
+    <string name="title">Naslov</string>
+    <string name="title_hint">npr. Vaje v delovnem zvezku</string>
+    <string name="subject">Predmet</string>
+    <string name="description">Opis</string>
+    <string name="description_hint">Dodatna navodila</string>
+    <string name="priority">Pomembnost</string>
+    <string name="low">Nizka</string>
+    <string name="medium">Srednja</string>
+    <string name="high">Visoka</string>
+    <string name="deadline">Rok</string>
+    <string name="choose_date">Izberi datum</string>
+    <string name="save">Shrani</string>
+    <string name="saved">Naloga je shranjena</string>
+    <string name="error_title">Vpiši naslov</string>
+
+    <string name="done">Opravljeno</string>
+    <string name="bravo">Bravo!</string>
+    <string name="swipe_hint">Povleci levo ali desno za naslednjo nalogo</string>
+    <string name="remind">Opomni me</string>
+    <string name="email_teacher">Pošlji e-pošto učitelju</string>
+    <string name="search_web">Poišči na spletu</string>
+    <string name="share">Deli</string>
+    <string name="no_app">Ni aplikacije za to dejanje</string>
+    <string name="delete">Izbriši</string>
+    <string name="delete_question">Ali res želiš izbrisati to nalogo?</string>
+    <string name="channel_name">Opomniki</string>
+    <string name="dont_forget">Ne pozabi:</string>
+
+    <string-array name="subjects">
+        <item>Matematika</item>
+        <item>Slovenščina</item>
+        <item>Angleščina</item>
+        <item>Mobilne aplikacije</item>
+        <item>Programiranje</item>
+        <item>Drugo</item>
+    </string-array>
+
+    <string-array name="motivation">
+        <item>Vsak velik projekt se začne z majhnim korakom!</item>
+        <item>Najprej najtežja naloga, potem bo lažje.</item>
+        <item>25 minut dela, 5 minut odmora. Gremo!</item>
+    </string-array>
+</resources>

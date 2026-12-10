@@ -1,0 +1,7 @@
+<resources>
+    <style name="Base.Theme.DomaceNaloge" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+    </style>
+
+    <style name="Theme.DomaceNaloge" parent="Base.Theme.DomaceNaloge" />
+</resources>
