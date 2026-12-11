@@ -101,23 +101,8 @@
                     android:layout_height="wrap_content"
                     android:text="@string/remind" />
     
-                <Button
-                    android:id="@+id/btnEmail"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="@string/email_teacher" />
     
-                <Button
-                    android:id="@+id/btnSearch"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="@string/search_web" />
     
-                <Button
-                    android:id="@+id/btnShare"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="@string/share" />
     
             </LinearLayout>
         </ScrollView>

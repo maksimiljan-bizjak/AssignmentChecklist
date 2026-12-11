@@ -7,7 +7,7 @@ Narejena v Android Studiu z Javo in XML.
 
 - **MainActivity** – seznam nalog, gumb za novo nalogo, meni.
 - **AddHomeworkActivity** – obrazec za novo nalogo.
-- **DetailActivity** – podrobnosti naloge, e-pošta, splet, deljenje, opomnik, brisanje.
+- **DetailActivity** – podrobnosti naloge, opomnik, brisanje.
 
 ## Kaj je uporabljeno iz lekcij
 
@@ -16,7 +16,6 @@ Narejena v Android Studiu z Javo in XML.
 | Aktivnosti in življenjski cikel | 3 aktivnosti, `Log.d` v `onCreate`, `onStart`, `onResume`, `onPause`, `onStop`, `onDestroy` |
 | Stanje aktivnosti | `onSaveInstanceState` ohrani izbrani datum ob obratu zaslona |
 | Eksplicitni Intenti | Odpiranje `AddHomeworkActivity` in `DetailActivity` (pošljemo `position` s `putExtra`) |
-| Implicitni Intenti, URI, `<queries>` | E-pošta (`ACTION_SENDTO`), splet (`ACTION_VIEW`), deljenje (`ACTION_SEND`) |
 | Layouts | `LinearLayout`, `FrameLayout`, `layout-land` za ležeči obrazec |
 | Text and scrolling views | `TextView`, `EditText`, `ScrollView` |
 | Buttons and clickable images | Gumbi, klikljiva slika knjige (Toast z motivacijo) |

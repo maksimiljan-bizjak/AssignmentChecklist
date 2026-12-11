@@ -34,10 +34,6 @@
     <string name="bravo">Bravo!</string>
     <string name="swipe_hint">Povleci levo ali desno za naslednjo nalogo</string>
     <string name="remind">Opomni me</string>
-    <string name="email_teacher">Pošlji e-pošto učitelju</string>
-    <string name="search_web">Poišči na spletu</string>
-    <string name="share">Deli</string>
-    <string name="no_app">Ni aplikacije za to dejanje</string>
     <string name="delete">Izbriši</string>
     <string name="delete_question">Ali res želiš izbrisati to nalogo?</string>
     <string name="channel_name">Opomniki</string>

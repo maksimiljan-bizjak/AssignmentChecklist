@@ -6,7 +6,6 @@ import android.app.NotificationManager;
 import android.app.PendingIntent;
 import android.content.Intent;
 import android.content.pm.PackageManager;
-import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
 import android.view.Menu;
@@ -96,14 +95,7 @@ public class DetailActivity extends AppCompatActivity {
             }
         });
 
-        Button btnEmail = findViewById(R.id.btnEmail);
-        Button btnSearch = findViewById(R.id.btnSearch);
-        Button btnShare = findViewById(R.id.btnShare);
         Button btnRemind = findViewById(R.id.btnRemind);
-
-        btnEmail.setOnClickListener(v -> sendEmail());
-        btnSearch.setOnClickListener(v -> searchWeb());
-        btnShare.setOnClickListener(v -> share());
         btnRemind.setOnClickListener(v -> showNotification());
 
         createNotificationChannel();
@@ -121,37 +113,6 @@ public class DetailActivity extends AppCompatActivity {
         tvPriority.setText(homework.priority);
         tvDescription.setText(homework.description);
         cbDone.setChecked(homework.done);
-    }
-
-    // ---------- Implicitni Intenti ----------
-
-    private void sendEmail() {
-        Intent intent = new Intent(Intent.ACTION_SENDTO);
-        intent.setData(Uri.parse("mailto:"));
-        intent.putExtra(Intent.EXTRA_SUBJECT, getHomework().subject + ": " + getHomework().title);
-        if (intent.resolveActivity(getPackageManager()) != null) {
-            startActivity(intent);
-        } else {
-            Toast.makeText(this, R.string.no_app, Toast.LENGTH_SHORT).show();
-        }
-    }
-
-    private void searchWeb() {
-        Uri uri = Uri.parse("https://www.google.com/search?q=" + Uri.encode(getHomework().title));
-        Intent intent = new Intent(Intent.ACTION_VIEW, uri);
-        if (intent.resolveActivity(getPackageManager()) != null) {
-            startActivity(intent);
-        } else {
-            Toast.makeText(this, R.string.no_app, Toast.LENGTH_SHORT).show();
-        }
-    }
-
-    private void share() {
-        Intent intent = new Intent(Intent.ACTION_SEND);
-        intent.setType("text/plain");
-        intent.putExtra(Intent.EXTRA_TEXT, getHomework().subject + ": " + getHomework().title
-                + " (rok " + getHomework().getDate() + ")");
-        startActivity(Intent.createChooser(intent, getString(R.string.share)));
     }
 
     // ---------- Obvestila ----------
